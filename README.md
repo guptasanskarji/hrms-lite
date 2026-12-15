@@ -13,6 +13,7 @@ It provides a simple, intuitive interface for tracking employees and their daily
 
 ---
 
+
 ## Tech Stack Used
 
 **Frontend:**
@@ -35,11 +36,13 @@ It provides a simple, intuitive interface for tracking employees and their daily
 
 ---
 
+
 ## Live URLs
-- **Frontend:** [https://your-frontend-url.vercel.app](https://your-frontend-url.vercel.app)  
+- **Frontend deployment:** [https://hrms-lite-delta.vercel.app](https://hrms-lite-delta.vercel.app)  
 - **Backend:** [https://hrms-lite-68ca.onrender.com](https://hrms-lite-68ca.onrender.com)  
 
 ---
+
 
 ## Steps to Run the Project Locally
 
@@ -75,8 +78,7 @@ npm install
 
 3. Start the development server:
 
-npm start
+npm run dev
 
 
-4. Open http://localhost:3000
- to view the frontend.
+4. Open the local URL printed by Vite in your terminal.
